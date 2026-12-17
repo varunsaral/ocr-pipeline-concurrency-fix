@@ -1,0 +1,21 @@
+{
+  "name": "ocr-pipeline-concurrency-fix",
+  "version": "1.0.0",
+  "description": "Reproduction and fix for parallel OCR page completion races",
+  "main": "dist/jobCoordinator.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ioredis": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
+  }
+}
